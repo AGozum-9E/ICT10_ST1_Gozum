@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>School Club Information</title>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+  
+</head>
+<body>
+  <div class="container">
+    <h1 class="mb-4">School Club Information</h1>
+
+    <div class="row g-3 align-items-end">
+      <div class="col-md-8">
+        <label for="club-select" class="form-label">Select a club</label>
+        <select id="club-select" class="form-select">
+          <option value="Basketball Varsity">Basketball Varsity</option>
+          <option value="Volleyball Varsity">Volleyball Varsity</option>
+          <option value="Dance Club">Dance Club</option>
+          <option value="Social Sciences Club">Social Sciences Club</option>
+        </select>
+      </div>
+      <div class="col-md-4">
+        <button class="btn btn-primary w-100" py-click="show_info">Show club information</button>
+      </div>
+    </div>
+
+    <div id="club-info" class="mt-3"></div>
+  </div>
+
+  <py-script src="main.py"></py-script>
+</body>
+</html>
